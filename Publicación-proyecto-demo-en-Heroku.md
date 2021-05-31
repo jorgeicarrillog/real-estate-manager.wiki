@@ -117,3 +117,8 @@ Para abrir un navegador web con la página inicial del proyecto publicado se pod
 
 `heroku open`
 
+
+## Créditos
+
+- Jorge Ivan Carrillo Gonzalez [(@jorgeicarrillog)](https://github.com/jorgeicarrillog).
+
