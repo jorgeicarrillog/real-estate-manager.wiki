@@ -44,12 +44,8 @@ siguiente comando:
 `heroku config:set APP_KEY=<PEGUE AQUÍ LA LLAVE GENERADA>`
 
 ## Publicar la aplicación en Heroku
-Para publicar en Heroku el código fuente -versionado- de la aplicación se debe ejecutar el siguiente
-comando.
 
-`git push heroku master`
-
-De manera opcional puede ser necesario que se especifique el tipo (buildpack) de plataforma de
+Puede ser necesario que se especifique el tipo (buildpack) de plataforma de
 desarrollo utilizada, en este caso PHP y NodeJS.
 
 `heroku buildpacks:set heroku/php`
@@ -73,6 +69,16 @@ Configure la version de node a utililizar en su archivo `composer.json` en la se
 }`
 
 Actualmente, las versiones compatibles son 12.x, 14.xy 16.x.
+
+
+Para publicar en Heroku el código fuente -versionado- de la aplicación se debe ejecutar el siguiente
+comando.
+
+`git push heroku master`
+
+`heroku run npm install`
+
+`heroku run npm run production`
 
 ## Publicar la base de datos DEMO en Heroku
 
