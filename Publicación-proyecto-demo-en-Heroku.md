@@ -50,10 +50,9 @@ comando.
 `git push heroku master`
 
 De manera opcional puede ser necesario que se especifique el tipo (buildpack) de plataforma de
-desarrollo utilizada, en este caso PHP y NodeJS.
+desarrollo utilizada, en este caso PHP.
 
 `heroku buildpacks:set heroku/php`
-`heroku buildpacks:set heroku/nodejs`
 
 ## Publicar la base de datos DEMO en Heroku
 
@@ -62,13 +61,13 @@ desarrollo utilizada, en este caso PHP y NodeJS.
 La cuenta gratuita para explorar Heroku permite crear una instancia pequeña de PostgreSQL mediante
 la ejecución del siguiente comando podemos crear la base de datos demo:
 
-`heroku addons:create heroku-postgresql:demo-real-estate-manager`
+`heroku addons:create heroku-postgresql:hobby-dev`
 
 Esto crea la variable de ambiente DATABASE_URL con la información de conexión a la base de datos.
 
 `heroku config | grep DATABASE_URL`
 
-Veremos algo parecido con la configuraciónde la base de datos:
+Veremos algo parecido con la configuración de la base de datos:
 
 `DATABASE_URL:`
 `postgres://ywzdjwwnasuijx:0de2e3ae68a07f5a04f9a2d354e81de8e55df133637ec22b04edcaff1d3e108b@ec2-175-129-205-197.compute1.amazonaws.com:5432/d676c1bk6bn5a1`
