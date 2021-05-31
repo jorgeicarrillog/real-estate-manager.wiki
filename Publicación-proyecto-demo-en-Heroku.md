@@ -1,3 +1,12 @@
+## Introducción
+[Heroku](https://www.heroku.com/home) es una plataforma de servicio de computación en la nube (conocidos como PaaS o Platform
+as a Service) que soporta distintos lenguajes de programación.
+
+A continuación veremos los pasos para publicar un demo del repositorio [real-estate-manager](https://github.com/jorgeicarrillog/real-estate-manager), creando y configurando una cuenta gratuita de Heroku.
+
+## Pre-requisitos
+Para realizar el proceso de publicación con Heroku debe tener instalado el [CLI de Heroku](https://devcenter.heroku.com/articles/getting-started-with-php#set-up) según si sistema operativo aquí puede encontrar las versiones correctas.
+
 ## Crear/verificar archivo el Procfile
 Use un **Procfile**, un archivo de texto en el directorio raíz de su aplicación, para declarar explícitamente qué comando debe ejecutarse para iniciar su aplicación.
 
