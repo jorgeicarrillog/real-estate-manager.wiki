@@ -50,9 +50,29 @@ comando.
 `git push heroku master`
 
 De manera opcional puede ser necesario que se especifique el tipo (buildpack) de plataforma de
-desarrollo utilizada, en este caso PHP.
+desarrollo utilizada, en este caso PHP y NodeJS.
 
 `heroku buildpacks:set heroku/php`
+`heroku buildpacks:set heroku/nodejs`
+
+Configure la version de node a utililizar en su archivo `composer.json` en la sección `engines`:
+
+`{
+  "name": "myapp",
+
+  "description": "a really cool app",
+
+  "version": "1.0.0",
+
+  "engines": {
+
+    "node": "14.x"
+
+  }
+
+}`
+
+Actualmente, las versiones compatibles son 12.x, 14.xy 16.x.
 
 ## Publicar la base de datos DEMO en Heroku
 
